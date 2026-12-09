@@ -1,20 +1,20 @@
 {
-  "name": "scrapy_poet",
-  "package": "scrapy-poet",
-  "version": "1.0.0",
-  "title": "مكتبة scrapy_poet — مكتبة scrapy_poet للغة APL للغة APL",
-  "description": "مكتبة scrapy_poet للغة APL. كلمات عربية للغة APL تلف حزمة scrapy_poet.",
-  "entry": "scrapy_poet_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "scrapy-poet"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "scrapy_poet"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-scrapy_poet"
+ "name": "scrapy_poet",
+ "package": "scrapy-poet",
+ "version": "1.0.0",
+ "title": "مكتبة scrapy_poet للغة APL",
+ "description": "مكتبة scrapy_poet للغة APL. كلمات عربية للغة APL تلف حزمة scrapy_poet.",
+ "entry": "scrapy_poet_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "scrapy-poet"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "scrapy_poet"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-scrapy_poet"
 }
